@@ -1,0 +1,13 @@
+# Pastas e arquivos que não devem ser versionados
+/var/*
+/generated/*
+/pub/static/*
+/pub/media/*
+/app/etc/config.php
+/app/etc/env.php
+/.htaccess.sample
+/vendor/*
+/node_modules/*
+
+# Arquivos de log
+*.log
